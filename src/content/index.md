@@ -13,8 +13,10 @@
 | ☎️ Discord | [yude](https://discordapp.com/users/116124230243975173) |
 | 🛍️ Amazon Wishlist | [yude のほしい物リスト](https://www.amazon.jp/hz/wishlist/ls/8WTKCPWKOJ2N?ref_=wl_share) |
 | 💻 Zenn | [yude](https://zenn.dev/yude) |
+| 🤷 LinkedIn | [yudejp](https://www.linkedin.com/in/yudejp/) |
 | 👓 VRChat | [yude](https://vrcprofile.com/p/yude) |
 | ✈️ Telegram | [@yudejp](https://t.me/yudejp) |
+| ✋️ Yo | [yude](https://justyo.co/yude) |
 | 🎮 Steam | [yudejp](https://steamcommunity.com/id/yudejp) |
 | 🎥 Twitch | [yudejp](https://twitch.tv/yudejp) |
 | 🖼️ Annict | [yude](https://annict.com/yude) |
