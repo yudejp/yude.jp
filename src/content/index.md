@@ -16,6 +16,8 @@
 | 🤷 LinkedIn | [yudejp](https://www.linkedin.com/in/yudejp/) |
 | 👓 VRChat | [yude](https://vrcprofile.com/p/yude) |
 | ✈️ Telegram | [@yudejp](https://t.me/yudejp) |
+| 🦋 アイドルマスター ミリオンライブ! シアターデイズ | `KRBBSEG2` |
+| 🌟 学園アイドルマスター | `FUCBNN5P` |
 | ✋️ Yo | [yude](https://justyo.co/yude) |
 | 🎮 Steam | [yudejp](https://steamcommunity.com/id/yudejp) |
 | 🎥 Twitch | [yudejp](https://twitch.tv/yudejp) |
